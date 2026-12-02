@@ -1,14 +1,14 @@
 class Ember < Formula
   desc "GPU-accelerated campfire terminal emulator"
   homepage "https://emberterm.com"
-  url "https://github.com/kingb/ember/archive/refs/tags/v0.6.2.tar.gz"
-  sha256 "8951b46b62a7a19852cece3fefd0e91407d353cbdef45db0ca8eec2dcf80af49"
+  url "https://github.com/kingb/ember/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "de14e79d1977c7309b32ebe5a63d038ef517c78fa1109d2728f1258071c6f7b4"
   license any_of: ["MIT", "Apache-2.0"]
 
   bottle do
-    root_url "https://github.com/kingb/ember/releases/download/v0.6.2"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "23e738c97a362f8bbcabc9da984108e0b5f5b92c0dbe51ef9a3222531e5952a0"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "542b2ce876ec7aaa9610214635fbe502a18f2a118acf49745af148c3ebfc59b9"
+    root_url "https://github.com/kingb/ember/releases/download/v0.7.0"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "f420f214352dbc42e731dc4943619ca324b90823d1ee68391dba71803c702511"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "9add5a23101ad593eb353debc40a64ebac538640235723da1b5c46acb76cbe36"
   end
 
   # Intended for Linux (macOS installs the notarized app bundle via the cask
